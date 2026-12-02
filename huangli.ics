@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:每日黄历
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:huangli-20261201@local
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:每日黄历
-DESCRIPTION:2026年12月01日\n\n【宜】\n开市.纳财.出行.祭祀.祈福.求嗣.斋醮.问名.入学.起基.定磉.置产.开渠.掘井.拆卸.栽种.纳畜.牧养.动土.破土.启钻\n\n【忌】\n移徙.入宅.出火.入殓.安葬\n\n【神位】\n喜神: 东北 | 福神: 正北 | 财神: 正北\n\n【冲煞】\n冲卯岁(生肖兔), 煞东\n\n【胎神】\n离 （白话：正南方）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:huangli-20261202@local
 DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
@@ -839,6 +830,15 @@ DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:每日黄历
 DESCRIPTION:2027年03月03日\n\n【宜】\n祭祀.平治道涂.馀事勿取\n\n【忌】\n嫁娶.祈福.掘井.安葬\n\n【神位】\n喜神: 西南 | 福神: 西北 | 财神: 正东\n\n【冲煞】\n冲亥岁(生肖猪), 煞东\n\n【胎神】\n离 （白话：正南方）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-20270304@local
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:每日黄历
+DESCRIPTION:2027年03月04日\n\n【宜】\n祈福.求嗣.斋醮.纳采.嫁娶.伐木.修造.动土.移徙.入宅.造庙.安机械.开市.入殓.除服.成服.移柩.安葬.破土.谢土\n\n【忌】\n置产.盖屋.合脊.开光.探病.安门.作灶\n\n【神位】\n喜神: 正南 | 福神: 东南 | 财神: 正南\n\n【冲煞】\n冲子岁(生肖鼠), 煞北\n\n【胎神】\n坤 （白话：西南方）
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
