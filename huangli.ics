@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:每日黄历
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:huangli-20261204@local
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:每日黄历
-DESCRIPTION:2026年12月04日\n\n【宜】\n嫁娶.造车器.出行.会亲友.移徙.入宅.修造.动土.雕刻.开光.安香.出火.理发.盖屋.合脊.起基.归岫.安门.拆卸.扫舍.栽种.造畜稠\n\n【忌】\n开市.纳采.造庙.安床.开渠.安葬\n\n【神位】\n喜神: 正南 | 福神: 东南 | 财神: 正南\n\n【冲煞】\n冲午岁(生肖马), 煞南\n\n【胎神】\n坎 （白话：正北方）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:huangli-20261205@local
 DTSTAMP:20261205T000000Z
 DTSTART;VALUE=DATE:20261205
@@ -839,6 +830,15 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:每日黄历
 DESCRIPTION:2027年03月06日\n\n【宜】\n祭祀.开光.塑绘.祈福.斋醮.裁衣.合帐.冠笄.嫁娶.拆卸.动土.移徙.入宅.入殓.移柩.安葬.谢土.求嗣.入学.理发.伐木.架马.作梁.出火.修造.起基.定磉.放水.赴任\n\n【忌】\n安门\n\n【神位】\n喜神: 东北 | 福神: 正北 | 财神: 东北\n\n【冲煞】\n冲寅岁(生肖虎), 煞南\n\n【胎神】\n坤 （白话：西南方）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-20270307@local
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:每日黄历
+DESCRIPTION:2027年03月07日\n\n【宜】\n祭祀.治病.破屋.坏垣.馀事勿取\n\n【忌】\n诸事不宜\n\n【神位】\n喜神: 西北 | 福神: 西南 | 财神: 东北\n\n【冲煞】\n冲卯岁(生肖兔), 煞东\n\n【胎神】\n坤 （白话：西南方）
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
