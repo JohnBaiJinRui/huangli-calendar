@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:每日黄历
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:huangli-20261207@local
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:每日黄历
-DESCRIPTION:2026年12月07日\n\n【宜】\n祭祀.修饰垣墙.馀事勿取\n\n【忌】\n诸事不宜\n\n【神位】\n喜神: 西北 | 福神: 西南 | 财神: 东北\n\n【冲煞】\n冲酉岁(生肖鸡), 煞西\n\n【胎神】\n坎 （白话：正北方）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:huangli-20261208@local
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20261208
@@ -839,6 +830,15 @@ DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:每日黄历
 DESCRIPTION:2027年03月09日\n\n【宜】\n开市.立券.交易.挂匾.祭祀.祈福.开光.入宅.移徙.安床.拆卸.动土.上梁.进人口\n\n【忌】\n嫁娶.行丧.架马.作梁.理发.牧养.安葬.纳畜.伐木\n\n【神位】\n喜神: 正南 | 福神: 东南 | 财神: 西南\n\n【冲煞】\n冲巳岁(生肖蛇), 煞西\n\n【胎神】\n坤 （白话：西南方）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-20270310@local
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:每日黄历
+DESCRIPTION:2027年03月10日\n\n【宜】\n理发.冠笄.嫁娶.进人口\n\n【忌】\n置产.伐木.纳畜.造畜稠.安葬.破土.作梁.作灶.开生坟\n\n【神位】\n喜神: 东南 | 福神: 东北 | 财神: 正北\n\n【冲煞】\n冲午岁(生肖马), 煞南\n\n【胎神】\n中 （白话：中央/中间）
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
