@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:每日黄历
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:huangli-20270101@local
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:每日黄历
-DESCRIPTION:2027年01月01日\n\n【宜】\n嫁娶.冠笄.祭祀.祈福.求嗣.雕刻.开光.安香.出行.入学.修造.动土.竖柱.上梁.盖屋.起基.安门.出火.移徙.入宅.掘井.造畜稠.安葬.破土.除服.成服\n\n【忌】\n开市.纳采.订盟.作灶.造庙.造船.经络\n\n【神位】\n喜神: 西北 | 福神: 西南 | 财神: 正东\n\n【冲煞】\n冲戌岁(生肖狗), 煞南\n\n【胎神】\n离 （白话：正南方）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:huangli-20270102@local
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270102
@@ -839,6 +830,15 @@ DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:每日黄历
 DESCRIPTION:2027年04月03日\n\n【宜】\n理发.冠笄.嫁娶.进人口.栽种.捕捉.针灸\n\n【忌】\n纳财.开市.安葬.破土\n\n【神位】\n喜神: 正南 | 福神: 东南 | 财神: 正南\n\n【冲煞】\n冲午岁(生肖马), 煞南\n\n【胎神】\n坎 （白话：正北方）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-20270404@local
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:每日黄历
+DESCRIPTION:2027年04月04日\n\n【宜】\n开光.祈福.求嗣.出行.解除.伐木.盖屋.起基.修造.架马.安门.移徙.入宅.造庙.除服.成服.移柩.谢土.纳畜.牧养\n\n【忌】\n纳采.动土.开市.交易\n\n【神位】\n喜神: 东南 | 福神: 东北 | 财神: 正南\n\n【冲煞】\n冲未岁(生肖羊), 煞东\n\n【胎神】\n坎 （白话：正北方）
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
